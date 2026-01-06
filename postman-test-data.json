@@ -1,0 +1,199 @@
+{
+    "users": [
+        {
+            "username": "admin01",
+            "password": "admin123",
+            "email": "admin@productstore.com",
+            "fullName": "Quản Trị Viên",
+            "role": "ADMIN",
+            "isActive": true
+        },
+        {
+            "username": "user01",
+            "password": "user123",
+            "email": "user@productstore.com",
+            "fullName": "Người Dùng Thông Thường",
+            "role": "USER",
+            "isActive": true
+        }
+    ],
+    "categories": [
+        {
+            "name": "Tiểu Thuyết",
+            "description": "Sách tiểu thuyết văn học",
+            "isActive": true
+        },
+        {
+            "name": "Khoa Học",
+            "description": "Sách về khoa học và công nghệ",
+            "isActive": true
+        },
+        {
+            "name": "Lịch Sử",
+            "description": "Sách về lịch sử",
+            "isActive": true
+        }
+    ],
+    "authors": [
+        {
+            "name": "Nguyễn Nhật Ánh",
+            "biography": "Tác giả nổi tiếng của Việt Nam với nhiều tác phẩm văn học được yêu thích",
+            "isActive": true
+        },
+        {
+            "name": "Mỹ Linh",
+            "biography": "Nhà văn Việt Nam hiện đại",
+            "isActive": true
+        },
+        {
+            "name": "Stephen Hawking",
+            "biography": "Nhà vật lý lý thuyết nổi tiếng thế giới",
+            "isActive": true
+        }
+    ],
+    "publishers": [
+        {
+            "name": "Nhà Xuất Bản Kim Đồng",
+            "address": "Hà Nội, Việt Nam",
+            "phone": "0243838080",
+            "email": "contact@kimdongtv.com",
+            "isActive": true
+        },
+        {
+            "name": "Nhà Xuất Bản Trẻ",
+            "address": "Hồ Chí Minh, Việt Nam",
+            "phone": "0283848484",
+            "email": "contact@nxbttre.com.vn",
+            "isActive": true
+        }
+    ],
+    "products": [
+        {
+            "title": "Chiếc Lá Bay",
+            "isbn": "978-604-50-5647-3",
+            "categoryId": 1,
+            "authorId": 1,
+            "publisherId": 1,
+            "description": "Một tác phẩm kinh điển của Nguyễn Nhật Ánh",
+            "price": 85000,
+            "quantity": 50,
+            "mainImage": "https://example.com/chiec-la-bay.jpg",
+            "additionalImages": "https://example.com/chiec-la-bay-1.jpg,https://example.com/chiec-la-bay-2.jpg",
+            "publishedDate": "2010-01-15T00:00:00",
+            "isActive": true
+        },
+        {
+            "title": "Thuyết Tương Đối",
+            "isbn": "978-604-50-5648-0",
+            "categoryId": 2,
+            "authorId": 3,
+            "publisherId": 2,
+            "description": "Cuốn sách giải thích thuyết tương đối của Einstein",
+            "price": 125000,
+            "quantity": 30,
+            "mainImage": "https://example.com/thuyet-tuong-doi.jpg",
+            "additionalImages": "https://example.com/thuyet-tuong-doi-1.jpg",
+            "publishedDate": "2015-05-20T00:00:00",
+            "isActive": true
+        }
+    ],
+    "customers": [
+        {
+            "fullName": "Trần Văn A",
+            "email": "tranan@email.com",
+            "phone": "0901234567",
+            "address": "123 Đường Tôn Đức Thắng, Quận 1, TP.HCM",
+            "isActive": true
+        },
+        {
+            "fullName": "Lê Thị B",
+            "email": "lethib@email.com",
+            "phone": "0912345678",
+            "address": "456 Đường Nguyễn Hữu Cảnh, Quận 3, TP.HCM",
+            "isActive": true
+        }
+    ],
+    "orders": [
+        {
+            "customerId": 1,
+            "orderDate": "2025-12-10T14:30:00",
+            "status": "PENDING",
+            "totalAmount": 210000,
+            "notes": "Giao hàng nhanh vào buổi sáng"
+        },
+        {
+            "customerId": 2,
+            "orderDate": "2025-12-11T10:15:00",
+            "status": "CONFIRMED",
+            "totalAmount": 85000,
+            "notes": ""
+        }
+    ],
+    "orderItems": [
+        {
+            "orderId": 1,
+            "productId": 1,
+            "quantity": 2,
+            "price": 85000,
+            "subtotal": 170000
+        },
+        {
+            "orderId": 1,
+            "productId": 2,
+            "quantity": 1,
+            "price": 125000,
+            "subtotal": 125000
+        },
+        {
+            "orderId": 2,
+            "productId": 1,
+            "quantity": 1,
+            "price": 85000,
+            "subtotal": 85000
+        }
+    ],
+    "payments": [
+        {
+            "orderId": 1,
+            "paymentMethod": "CREDIT_CARD",
+            "status": "COMPLETED",
+            "amount": 210000,
+            "paymentDate": "2025-12-10T15:00:00",
+            "transactionCode": "TXN20251210001",
+            "description": "Thanh toán đơn hàng #1"
+        },
+        {
+            "orderId": 2,
+            "paymentMethod": "BANK_TRANSFER",
+            "status": "PENDING",
+            "amount": 85000,
+            "paymentDate": "2025-12-11T11:00:00",
+            "transactionCode": "TXN20251211001",
+            "description": "Thanh toán đơn hàng #2"
+        }
+    ],
+    "shippingAddresses": [
+        {
+            "orderId": 1,
+            "fullName": "Trần Văn A",
+            "phone": "0901234567",
+            "address": "123 Đường Tôn Đức Thắng",
+            "city": "Hồ Chí Minh",
+            "district": "Quận 1",
+            "ward": "Phường Bến Nghé",
+            "postalCode": "700000",
+            "notes": "Gọi trước khi giao hàng"
+        },
+        {
+            "orderId": 2,
+            "fullName": "Lê Thị B",
+            "phone": "0912345678",
+            "address": "456 Đường Nguyễn Hữu Cảnh",
+            "city": "Hồ Chí Minh",
+            "district": "Quận 3",
+            "ward": "Phường Võ Thị Sáu",
+            "postalCode": "700000",
+            "notes": ""
+        }
+    ]
+}
