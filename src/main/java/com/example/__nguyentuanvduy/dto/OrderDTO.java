@@ -14,5 +14,7 @@ public class OrderDTO {
     private LocalDateTime orderDate;
     private String status;
     private BigDecimal totalAmount;
+    private String shippingMethod;
+    private BigDecimal shippingFee;
     private String notes;
 }

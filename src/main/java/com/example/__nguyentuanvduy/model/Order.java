@@ -42,6 +42,11 @@ public class Order {
     @Column(nullable = false)
     @Builder.Default
     private LocalDateTime updatedAt = LocalDateTime.now();
+    @Column(nullable = false)
+    private String shippingMethod;
+
+    @Column(nullable = false, precision = 10, scale = 2)
+    private BigDecimal shippingFee;
 
     public enum OrderStatus {
         PENDING, CONFIRMED, SHIPPED, DELIVERED, CANCELLED
